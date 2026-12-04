@@ -1,0 +1,25 @@
+{
+  "name": "sistem-data-buku",
+  "version": "1.0.0",
+  "description": "REST API Sistem Data Buku Perpustakaan menggunakan Node.js, Express.js, dan MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "rest-api",
+    "nodejs",
+    "express",
+    "mysql",
+    "perpustakaan",
+    "crud"
+  ],
+  "author": "Kelompok 2 - X PPLG SMK TI BAZMA",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
